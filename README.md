@@ -87,8 +87,60 @@
 
 ---
 
+
 ## 🌟 Featured Projects
 
+### 🏦 Vaultline – Advanced Digital Banking Management System
+
+**🔗 Live Site:**
+https://advanceddigitalbankingmanagementsys.vercel.app/
+
+**💻 GitHub Repository:**
+https://github.com/Avishek-Pratyay/Advanced-Digital-Banking-Management-System
+
+**Tech Stack:**
+Next.js • TypeScript • Tailwind CSS • Redux Toolkit • RTK Query • NextAuth • PostgreSQL • Drizzle ORM • Zod • Recharts
+
+**Key Features:**
+
+* 👥 Three-role architecture with Admin, Bank Staff, and Customer dashboards
+* 🏦 Bank account creation, management, account switching, and transaction limits
+* 💸 Secure fund transfers with atomic database transactions and duplicate transaction prevention
+* 💰 Deposit and withdrawal requests with staff approval workflows
+* 💳 Loan application, approval, disbursement, and repayment tracking
+* 📊 Interactive analytics dashboards with real-time banking statistics and charts
+* 🔐 Secure authentication with JWT sessions, bcrypt password hashing, and optional two-factor authentication
+* 🧾 Downloadable PDF transaction receipts and CSV/PDF account statements
+* 🚩 Suspicious transaction detection, audit logs, and account security controls
+* 🌙 Responsive interface with light and dark themes
+
+---
+
+### 🏥 Doctor Tracker – Full-Stack Healthcare Management System
+
+**🔗 Live Site:**
+https://doctor-tracker-frontend-phi.vercel.app/
+
+**💻 GitHub Repositories:**
+- [Frontend](https://github.com/Avishek-Pratyay/doctor-tracker-frontend)
+- [Backend](https://github.com/Avishek-Pratyay/doctor-tracker-backend)
+
+**Tech Stack:**
+Next.js • React.js • TypeScript • Tailwind CSS • Node.js • Express.js • MongoDB Atlas • Mongoose • JWT Authentication • Axios • Recharts
+
+**Key Features:**
+
+* 🔐 Secure authentication with JWT, bcrypt password hashing, and protected routes
+* 👨‍⚕️ Complete doctor management with add, update, delete, search, and filtering functionality
+* 🏥 Patient management with medical conditions, diagnosis, admission dates, and clinical notes
+* 👥 Assign and manage patients under specific doctors
+* 📊 Interactive analytics dashboard with KPI cards, bar charts, area charts, and donut charts
+* 🔍 Advanced search, filtering, sorting, and pagination
+* 🛡️ Role-based access control and protected API endpoints
+* ⚡ RESTful API development with centralized error handling and input validation
+* 📱 Responsive dashboard interface for efficient healthcare management
+
+---
 
 ### 🚀 StartupForge – Startup Collaboration & Recruitment Platform
 
@@ -181,6 +233,7 @@ React.js • Tailwind CSS • Recharts • React Router • Context API • Java
 * 🔍 Communication history monitoring
 * 📱 Responsive user experience
 
+
 ---
 
 ## 💪 Strengths
@@ -212,7 +265,7 @@ React.js • Tailwind CSS • Recharts • React Router • Context API • Java
 
 * 🌐 Portfolio: https://avishekp.netlify.app/
 * 💼 LinkedIn: http://www.linkedin.com/in/avishek-chanda
-* 📧 Email: [avishekpratyay97@gmail.com](mailto:avishekpratyay97@gmail.com)
+* 📧 Email: [avishekp.aiub@gmail.com](mailto:avishekp.aiub@gmail.com)
 
 ---
 
